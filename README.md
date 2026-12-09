@@ -26,7 +26,7 @@ Writed with native Typescript code and no dependencies are used.
 ```
 ...
 
-import { Cr } from "@cimo/request/dist/src/Main";
+import { Cr } from "@cimo/request/dist/src/Main.js";
 
 ...
 
